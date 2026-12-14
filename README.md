@@ -1,3 +1,7 @@
+![make.fun competition badge](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)
+![make.fun rank badge](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/abudu1014/makefun-lock-the-character/rank.svg)
+![make.fun reward badge](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/abudu1014/makefun-lock-the-character/reward.svg)
+
 # Lock the Character, Lock the Look
 
 An entry for the make.fun bounty [Lock the Character, Lock the Look](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976).
